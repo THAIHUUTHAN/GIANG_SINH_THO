@@ -13,12 +13,15 @@ window.CARD_CONFIG = {
   /* ---------- Lời chúc (khung bên phải cây thông) ----------
    * Viết bình thường, xuống dòng bằng Enter. Chữ sẽ hiện ra dần đều.
    * TODO: thay đoạn bên dưới bằng lời chúc thật. */
-  wish: `Gửi Thỏ iu của Cún,
+  wish: `Gửi đến bạn Thỏ Ngọc đáng iu!
 
-[ Nào đến giáng sinh thì Lời chúc Giáng sinh sẽ được Cún bổ sung ở đây...
-Thỏ xem và góp ý nheee iuu thỏoooooooo]
+Chúc bạn nhỏ đáng iu của tui có một mùa giáng sinh thật ấm áp và hạnh phúc bên người "Thân" và gia đình. Chúc cho những dự định và mong muốn của bạn trong năm mới sẽ diễn ra thuận lợi và đạt được kết quả bạn mong muốn.
 
-Merry Christmas! ♥`,
+Dù thời gian được quen biết và đồng hành với bạn chưa là nhiều nhưng mình vẫn luôn rất nghiêm túc biết ơn và mong muốn được yêu thương và đồng hành cùng bạn trên quãng đường sắp tới.
+
+Năm mới sắp đến và những điều tốt đẹp nhất đều đang chờ đón chúng mình đó nên là nếu có điều gì làm bạn không vui hay chưa như ý thì cuối năm nay mình đưa bạn đi chùa và mong là sẽ có thêm thời gian để lắng nghe bạn tâm sự nhé:3
+
+Từ: Bạn trai Cún con của bạn`,
 
   /* Tốc độ gõ chữ (mili-giây cho mỗi ký tự). Số càng lớn chữ hiện càng chậm. */
   typingSpeed: 60,
@@ -58,6 +61,14 @@ Merry Christmas! ♥`,
     { src: "assets/photos/07.jpg", caption: "Thỏ chụp Cún ngắm đèn", date: "" },
     { src: "assets/photos/08.jpg", caption: "Thỏ iu bên ô cửa vòm", date: "" },
     { src: "assets/photos/09.jpg", caption: "Thỏ iu cười xinh", date: "" },
+    { src: "assets/photos/Tho-o-Hue-1.jpg", caption: "Thỏ ở Huế", date: "" },
+    { src: "assets/photos/Tho-o-Hue-2.jpg", caption: "Thỏ ở Huế (tấm 2)", date: "" },
+    { src: "assets/photos/Trien-lam-gap-giay.jpg", caption: "Đi triển lãm gấp giấy", date: "" },
+    { src: "assets/photos/Trien-lam-gap-giay-2.jpg", caption: "Triển lãm gấp giấy (tấm 2)", date: "" },
+    { src: "assets/photos/Len-pho-voi-tho.jpg", caption: "Lên phố với Thỏ", date: "" },
+    { src: "assets/photos/Cun-bao-ve-do-an.jpg", caption: "Cún bảo vệ đồ án", date: "" },
+    { src: "assets/photos/Tho-tot-nghiep.jpg", caption: "Thỏ tốt nghiệp", date: "" },
+    { src: "assets/photos/Tot-nghiep-cung-tho.jpg", caption: "Tốt nghiệp cùng Thỏ", date: "" },
     /* video: tự chạy, không tiếng, lặp lại */
     { video: "assets/videos/01.mp4", poster: "assets/videos/01-poster.jpg", caption: "Chuyến tàu công viên Thống Nhất", date: "" },
   ],

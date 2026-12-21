@@ -653,7 +653,7 @@
     if (as.matchSong !== false && isFinite(dur) && dur > 30) {
       // cuộn hết phần ảnh vừa đúng lúc bài hát kết thúc
       const dist = document.documentElement.scrollHeight - window.innerHeight - $('#gallery').offsetTop;
-      speed = Math.max(18, Math.min(90, dist / (dur - 4)));
+      speed = Math.max(18, Math.min(70, dist / (dur - 4)));
     }
     AutoScroll.run($('#gallery').offsetTop, speed);
   }
